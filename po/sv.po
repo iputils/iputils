@@ -8,14 +8,16 @@ msgstr ""
 "Project-Id-Version: iputils\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-19 19:59+0200\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-11-30 18:18+0000\n"
+"Last-Translator: Daniel Nylander <po@danielnylander.se>\n"
+"Language-Team: Swedish <https://translate.fedoraproject.org/projects/iputils/"
+"iputils/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2026.11.2\n"
 
 #: arping.c:123
 #, c-format
@@ -37,6 +39,22 @@ msgid ""
 "  -i <interval> set interval between packets (default: 1 second)\n"
 "  -I <device>   which ethernet device to use"
 msgstr ""
+"\n"
+"Användning:\n"
+"  arping [alternativ] <destination>\n"
+"\n"
+"Alternativ:\n"
+"  -f            avsluta efter första svaret\n"
+"  -q            kör tyst\n"
+"  -b            fortsätt att sända broadcast, använd inte unicast\n"
+"  -D            läge för detektering av dubblerade adresser\n"
+"  -U            oombedd ARP, uppdatera grannarna\n"
+"  -A            ARP-svarsläge, uppdatera grannarna\n"
+"  -V            visa version och avsluta\n"
+"  -c <count>    antal paket att skicka\n"
+"  -w <timeout>  hur länge du ska vänta på svar\n"
+"  -i <interval> ange intervallet mellan paket (standard: 1 sekund)\n"
+"  -I <device>   vilket Ethernet-gränssnitt som ska användas"
 
 #: arping.c:142
 #, c-format
@@ -47,140 +65,145 @@ msgid ""
 "\n"
 "For more details see arping(8).\n"
 msgstr ""
+"\n"
+"  -s <source>   käll-IP-adress\n"
+"  <destination> DNS-namn eller IP-adress\n"
+"\n"
+"Mer information finns i manualsidan arping(8).\n"
 
 #: arping.c:305
 #, c-format
 msgid "Sent %d probes (%d broadcast(s))\n"
-msgstr ""
+msgstr "Skickade %d sonderingspaket (%d broadcastpaket)\n"
 
 #: arping.c:306
 #, c-format
 msgid "Received %d response(s)"
-msgstr ""
+msgstr "Tog emot %d svar"
 
 #: arping.c:310
 #, c-format
 msgid "%d request(s)"
-msgstr ""
+msgstr "%d begäran"
 
 #: arping.c:312
 #, c-format
 msgid "%s%d broadcast(s)"
-msgstr ""
+msgstr "%s%d broadcastpaket"
 
 #: arping.c:422
 msgid "Unicast"
-msgstr ""
+msgstr "Unicast"
 
 #: arping.c:422
 msgid "Broadcast"
-msgstr ""
+msgstr "Broadcast"
 
 #: arping.c:423
 #, c-format
 msgid "%s from "
-msgstr ""
+msgstr "%s från "
 
 #: arping.c:423
 msgid "reply"
-msgstr ""
+msgstr "svar"
 
 #: arping.c:423
 msgid "request"
-msgstr ""
+msgstr "begäran"
 
 #: arping.c:428
 #, c-format
 msgid "for %s "
-msgstr ""
+msgstr "för %s "
 
 #: arping.c:433
 #, c-format
 msgid "for "
-msgstr ""
+msgstr "för "
 
 #: arping.c:443
 #, c-format
 msgid " %ld.%03ldms\n"
-msgstr ""
+msgstr " %ld.%03ldms\n"
 
 #: arping.c:445
 #, c-format
 msgid " UNSOLICITED?\n"
-msgstr ""
+msgstr " OBEGÄRT?\n"
 
 #: arping.c:596
 #, c-format
 msgid "Interface \"%s\" is down\n"
-msgstr ""
+msgstr "Gränssnittet \"%s\" är nere\n"
 
 #: arping.c:604
 #, c-format
 msgid "Interface \"%s\" is not ARPable\n"
-msgstr ""
+msgstr "Gränssnittet \"%s\" stöder inte ARP\n"
 
 #: arping.c:697
 #, c-format
 msgid "WARNING: using default broadcast address.\n"
-msgstr ""
+msgstr "VARNING: använder standardadress för broadcast.\n"
 
 #: arping.c:905 arping.c:908 arping.c:911 ping/ping.c:415 ping/ping.c:465
 #: ping/ping.c:517 ping/ping.c:525 ping/ping.c:569 ping/ping.c:572
 #: ping/ping.c:575 ping/ping.c:588 tracepath.c:679 tracepath.c:682
 #: tracepath.c:685 tracepath.c:710
 msgid "invalid argument"
-msgstr ""
+msgstr "ogiltigt argument"
 
 #: arping.c:978
 #, c-format
 msgid "Device %s not available."
-msgstr ""
+msgstr "Enheten %s är inte tillgänglig."
 
 #: arping.c:979
 msgid "Suitable device could not be determined. Please, use option -I."
-msgstr ""
+msgstr "Det gick inte att avgöra lämplig enhet. Använd alternativet -I."
 
 #: arping.c:999
 msgid "WARNING: interface is ignored"
-msgstr ""
+msgstr "VARNING: gränssnittet ignoreras"
 
 #: arping.c:1018
 msgid "WARNING: setsockopt(SO_DONTROUTE)"
-msgstr ""
+msgstr "VARNING: setsockopt(SO_DONTROUTE)"
 
 #: arping.c:1042
 #, c-format
 msgid "Interface \"%s\" is not ARPable (no ll address)\n"
-msgstr ""
+msgstr "Gränssnittet \"%s\" stöder inte ARP (saknar länkadress)\n"
 
 #: arping.c:1051
 #, c-format
 msgid "ARPING %s "
-msgstr ""
+msgstr "ARPING %s "
 
 #: arping.c:1052
 #, c-format
 msgid "from %s %s\n"
-msgstr ""
+msgstr "från %s %s\n"
 
 #: arping.c:1056
 msgid "no source address in not-DAD mode"
-msgstr ""
+msgstr "ingen källadress i läge utan DAD"
 
 #: clockdiff.c:242
 #, c-format
 msgid "Wrong timestamp %d\n"
-msgstr ""
+msgstr "Felaktig tidsstämpel %d\n"
 
 #: clockdiff.c:247
 #, c-format
 msgid "Overflow %d hops\n"
-msgstr ""
+msgstr "Överskridet antal hopp: %d\n"
 
 #: clockdiff.c:272
 #, c-format
 msgid "wrong timestamps\n"
-msgstr ""
+msgstr "felaktiga tidsstämplar\n"
 
 #: clockdiff.c:453
 #, c-format
@@ -202,25 +225,42 @@ msgid ""
 "\n"
 "For more details see clockdiff(8).\n"
 msgstr ""
+"\n"
+"Användning:\n"
+"  clockdiff [alternativ] <destination>\n"
+"\n"
+"Alternativ:\n"
+"                utan -o används endast ICMP-tidsstämpel (se RFC 792, sidan "
+"16)\n"
+"  -o            använd IP-tidsstämpel och ICMP-eko\n"
+"  -o1           använd IP-tidsstämpel med tre termer och ICMP-eko\n"
+"  -T, --time-format <ctime|iso>\n"
+"                  ange tidsformat; ctime är standard\n"
+"  -I            alias för --time-format=iso\n"
+"  -h, --help    visa denna hjälp\n"
+"  -V, --version visa version och avsluta\n"
+"  <destination> DNS-namn eller IP-adress\n"
+"\n"
+"Mer information finns i manualsidan clockdiff(8).\n"
 
 #: clockdiff.c:598
 msgid "measure: unknown failure"
-msgstr ""
+msgstr "mätning: okänt fel"
 
 #: clockdiff.c:603
 #, c-format
 msgid "%s is down"
-msgstr ""
+msgstr "%s är nere"
 
 #: clockdiff.c:606
 #, c-format
 msgid "%s time transmitted in a non-standard format"
-msgstr ""
+msgstr "%s-tid skickades i ett format som inte är standard"
 
 #: clockdiff.c:609
 #, c-format
 msgid "%s is unreachable"
-msgstr ""
+msgstr "%s kan inte nås"
 
 #: clockdiff.c:628
 #, c-format
@@ -228,39 +268,41 @@ msgid ""
 "\n"
 "host=%s rtt=%ld(%ld)ms/%ldms delta=%dms/%dms %s\n"
 msgstr ""
+"\n"
+"värd=%s rtt=%ld(%ld)ms/%ldms delta=%dms/%dms %s\n"
 
 #: ping/node_info.c:169
 #, c-format
 msgid "Qtype conflict\n"
-msgstr ""
+msgstr "Konflikt mellan frågetyper\n"
 
 #: ping/node_info.c:221
 #, c-format
 msgid "Subject type conflict\n"
-msgstr ""
+msgstr "Konflikt mellan subjekttyper\n"
 
 #: ping/node_info.c:312
 #, c-format
 msgid "IDN encoding error: %s"
-msgstr ""
+msgstr "Fel vid IDN-kodning: %s"
 
 #: ping/node_info.c:323
 msgid "too long scope name"
-msgstr ""
+msgstr "omfångsnamnet är för långt"
 
 #: ping/node_info.c:347 ping/node_info.c:389 ping/ping.c:1073
 #: ping/ping6_common.c:311
 msgid "memory allocation failed"
-msgstr ""
+msgstr "minnesallokeringen misslyckades"
 
 #: ping/node_info.c:359
 #, c-format
 msgid "inappropriate subject name: %s"
-msgstr ""
+msgstr "olämpligt subjektnamn: %s"
 
 #: ping/node_info.c:362
 msgid "dn_comp() returned too long result"
-msgstr ""
+msgstr "dn_comp() returnerade ett för långt resultat"
 
 #: ping/node_info.c:402
 #, c-format
@@ -284,113 +326,134 @@ msgid ""
 "  subject-name=name\n"
 "  subject-fqdn=name\n"
 msgstr ""
+"ping -6 -N <nodeinfo opt>\n"
+"Hjälp:\n"
+"  help\n"
+"Fråga:\n"
+"  name\n"
+"  ipv6\n"
+"  ipv6-all\n"
+"  ipv6-compatible\n"
+"  ipv6-global\n"
+"  ipv6-linklocal\n"
+"  ipv6-sitelocal\n"
+"  ipv4\n"
+"  ipv4-all\n"
+"Subjekt:\n"
+"  subject-ipv6=addr\n"
+"  subject-ipv4=addr\n"
+"  subject-name=name\n"
+"  subject-fqdn=name\n"
 
 #: ping/ping.c:108 ping/ping.c:738
 #, c-format
 msgid "unknown protocol family: %d"
-msgstr ""
+msgstr "okänd protokollfamilj: %d"
 
 #: ping/ping.c:123
 #, c-format
 msgid "unknown sock type: %d"
-msgstr ""
+msgstr "okänd sockettyp: %d"
 
 #: ping/ping.c:218
 msgid "=> missing cap_net_raw+p capability or setuid?"
-msgstr ""
+msgstr "=> saknas kanske cap_net_raw+p-kapacitet eller setuid?"
 
 #: ping/ping.c:257
 #, c-format
 msgid "option argument contains garbage: %s"
-msgstr ""
+msgstr "alternativets argument innehåller skräp: %s"
 
 #: ping/ping.c:258
 msgid "this will become fatal error in the future"
-msgstr ""
+msgstr "detta blir ett fatalt fel i framtiden"
 
 #: ping/ping.c:292
 #, c-format
 msgid "bad value for flowinfo: %s"
-msgstr ""
+msgstr "felaktigt värde för flowinfo: %s"
 
 #: ping/ping.c:295
 #, c-format
 msgid "flow value is greater than 20 bits: %s"
-msgstr ""
+msgstr "flödesvärdet är större än 20 bitar: %s"
 
 #: ping/ping.c:317
 #, c-format
 msgid "bad TOS value: %s"
-msgstr ""
+msgstr "felaktigt TOS-värde: %s"
 
 #: ping/ping.c:320
 #, c-format
 msgid "the decimal value of TOS bits must be in range 0-255: %d"
 msgstr ""
+"det decimala värdet för TOS-bitar måste ligga inom intervallet 0–255: %d"
 
 #: ping/ping.c:405 ping/ping.c:442
 msgid "only one -4 or -6 option may be specified"
-msgstr ""
+msgstr "bara ett av alternativen -4 och -6 får anges"
 
 #: ping/ping.c:423 ping/ping.c:428
 msgid "only one of -T or -R may be used"
-msgstr ""
+msgstr "bara ett av alternativen -T och -R får användas"
 
 #: ping/ping.c:437
 #, c-format
 msgid "invalid timestamp type: %s"
-msgstr ""
+msgstr "ogiltig tidsstämpeltyp: %s"
 
 #: ping/ping.c:483
 msgid "bad timing interval"
-msgstr ""
+msgstr "felaktigt tidsintervall"
 
 #: ping/ping.c:485
 #, c-format
 msgid "bad timing interval: %s"
-msgstr ""
+msgstr "felaktigt tidsintervall: %s"
 
 #: ping/ping.c:496
 #, c-format
 msgid "cannot copy: %s"
-msgstr ""
+msgstr "det går inte att kopiera: %s"
 
 #: ping/ping.c:505
 #, c-format
 msgid "invalid source address: %s"
-msgstr ""
+msgstr "ogiltig källadress: %s"
 
 #: ping/ping.c:519
 #, c-format
 msgid "cannot set preload to value greater than 3: %d"
-msgstr ""
+msgstr "det går inte att ange ett förladdningsvärde över 3: %d"
 
 #: ping/ping.c:538
 #, c-format
 msgid "invalid -M argument: %s"
-msgstr ""
+msgstr "ogiltigt argument till -M: %s"
 
 #: ping/ping.c:594
 msgid "bad linger time"
-msgstr ""
+msgstr "felaktig väntetid"
 
 #: ping/ping.c:596
 #, c-format
 msgid "bad linger time: %s"
-msgstr ""
+msgstr "felaktig väntetid: %s"
 
 #: ping/ping.c:613
 msgid "WARNING: reverse DNS resolution (PTR lookup) disabled, enforce with -H"
 msgstr ""
+"VARNING: omvänd DNS-uppslagning (PTR-uppslagning) är inaktiverad; tvinga den "
+"med -H"
 
 #: ping/ping.c:632
 msgid "WARNING: ident 0 => forcing raw socket"
-msgstr ""
+msgstr "VARNING: ident 0 => tvingar fram raw-socket"
 
 #: ping/ping.c:678
 #, c-format
 msgid "invalid -s value: '%d': out of range: 0 <= value <= %d"
-msgstr ""
+msgstr "ogiltigt värde för -s: '%d': utanför intervallet: 0 <= värde <= %d"
 
 #: ping/ping.c:706
 #, c-format
@@ -398,39 +461,43 @@ msgid ""
 "Warning: IPv6 link-local address on ICMP datagram socket may require ifname "
 "or scope-id => use: address%%<ifname|scope-id>"
 msgstr ""
+"Varning: en IPv6-länk-lokal adress på ett ICMP-datagramsocket kan kräva "
+"gränssnittsnamn eller scope-id => använd: address%%<ifname|scope-id>"
 
 #: ping/ping.c:761 ping/ping6_common.c:102
 #, c-format
 msgid "unknown iface: %s"
-msgstr ""
+msgstr "okänt gränssnitt: %s"
 
 #: ping/ping.c:883
 msgid "warning: QOS sockopts"
-msgstr ""
+msgstr "varning: QOS-socketalternativ"
 
 #: ping/ping.c:894
 msgid ""
 "Do you want to ping broadcast? Then -b. If not, check your local firewall "
 "rules"
 msgstr ""
+"Vill du skicka ping till broadcast? Använd då -b. Kontrollera annars de "
+"lokala brandväggsreglerna"
 
 #: ping/ping.c:895
 #, c-format
 msgid "WARNING: pinging broadcast address\n"
-msgstr ""
+msgstr "VARNING: skickar ping till broadcast-adress\n"
 
 #: ping/ping.c:898 ping/ping.c:1053
 msgid "cannot set broadcasting"
-msgstr ""
+msgstr "det går inte att aktivera broadcast"
 
 #: ping/ping.c:919
 msgid "gatifaddrs failed"
-msgstr ""
+msgstr "getifaddrs misslyckades"
 
 #: ping/ping.c:931 ping/ping6_common.c:228
 #, c-format
 msgid "Warning: source address might be selected on device other than: %s"
-msgstr ""
+msgstr "Varning: källadressen kan väljas på en annan enhet än: %s"
 
 #: ping/ping.c:947
 #, c-format
@@ -438,38 +505,40 @@ msgid ""
 "minimal interval for broadcast ping for user must be >= %d ms, use -i %s (or "
 "higher)"
 msgstr ""
+"minsta intervall för broadcast-ping för användare måste vara >= %d ms; "
+"använd -i %s (eller högre)"
 
 #: ping/ping.c:952
 msgid "broadcast ping does not fragment"
-msgstr ""
+msgstr "broadcast-ping fragmenteras inte"
 
 #: ping/ping.c:982
 msgid "WARNING: setsockopt(ICMP_FILTER)"
-msgstr ""
+msgstr "VARNING: setsockopt(ICMP_FILTER)"
 
 #: ping/ping.c:987
 msgid "WARNING: your kernel is veeery old. No problems."
-msgstr ""
+msgstr "VARNING: din kärna är väldigt gammal. Inga problem."
 
 #: ping/ping.c:991
 msgid "WARNING: setsockopt(IP_RECVTTL)"
-msgstr ""
+msgstr "VARNING: setsockopt(IP_RECVTTL)"
 
 #: ping/ping.c:993
 msgid "WARNING: setsockopt(IP_RETOPTS)"
-msgstr ""
+msgstr "VARNING: setsockopt(IP_RETOPTS)"
 
 #: ping/ping.c:1059
 msgid "cannot disable multicast loopback"
-msgstr ""
+msgstr "det går inte att inaktivera multicast-loopback"
 
 #: ping/ping.c:1064
 msgid "cannot set multicast time-to-live"
-msgstr ""
+msgstr "det går inte att ange multicastens time-to-live"
 
 #: ping/ping.c:1066
 msgid "cannot set unicast time-to-live"
-msgstr ""
+msgstr "det går inte att ange unicastens time-to-live"
 
 #: ping/ping.c:1107
 #, c-format
@@ -477,6 +546,8 @@ msgid ""
 "\n"
 "NOP"
 msgstr ""
+"\n"
+"NOP"
 
 #: ping/ping.c:1118
 #, c-format
@@ -484,11 +555,13 @@ msgid ""
 "\n"
 "%cSRR: "
 msgstr ""
+"\n"
+"%cSRR: "
 
 #: ping/ping.c:1156
 #, c-format
 msgid "\t(same route)"
-msgstr ""
+msgstr "\t(samma väg)"
 
 #: ping/ping.c:1161
 #, c-format
@@ -496,6 +569,8 @@ msgid ""
 "\n"
 "RR: "
 msgstr ""
+"\n"
+"RR: "
 
 #: ping/ping.c:1197
 #, c-format
@@ -503,26 +578,28 @@ msgid ""
 "\n"
 "TS: "
 msgstr ""
+"\n"
+"TS: "
 
 #: ping/ping.c:1229
 #, c-format
 msgid "\t%ld absolute not-standard"
-msgstr ""
+msgstr "\t%ld absolut, ej standard"
 
 #: ping/ping.c:1231
 #, c-format
 msgid "\t%ld not-standard"
-msgstr ""
+msgstr "\t%ld, ej standard"
 
 #: ping/ping.c:1235
 #, c-format
 msgid "\t%ld absolute"
-msgstr ""
+msgstr "\t%ld absolut"
 
 #: ping/ping.c:1246
 #, c-format
 msgid "Unrecorded hops: %d\n"
-msgstr ""
+msgstr "Oregistrerade hopp: %d\n"
 
 #: ping/ping.c:1250
 #, c-format
@@ -530,263 +607,265 @@ msgid ""
 "\n"
 "unknown option %x"
 msgstr ""
+"\n"
+"okänt alternativ %x"
 
 #: ping/ping.c:1270
 #, c-format
 msgid "Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst Data\n"
-msgstr ""
+msgstr "Vr HL TOS  Len   ID Flg  off TTL Pro  cks      Src      Dst Data\n"
 
 #: ping/ping.c:1271
 #, c-format
 msgid " %1x  %1x  %02x %04x %04x"
-msgstr ""
+msgstr " %1x  %1x  %02x %04x %04x"
 
 #: ping/ping.c:1273
 #, c-format
 msgid "   %1x %04x"
-msgstr ""
+msgstr "   %1x %04x"
 
 #: ping/ping.c:1275
 #, c-format
 msgid "  %02x  %02x %04x"
-msgstr ""
+msgstr "  %02x  %02x %04x"
 
 #: ping/ping.c:1291
 #, c-format
 msgid "Echo Reply\n"
-msgstr ""
+msgstr "Eko-svar\n"
 
 #: ping/ping.c:1297
 #, c-format
 msgid "Destination Net Unreachable\n"
-msgstr ""
+msgstr "Målnätet kan inte nås\n"
 
 #: ping/ping.c:1300
 #, c-format
 msgid "Destination Host Unreachable\n"
-msgstr ""
+msgstr "Målvärden kan inte nås\n"
 
 #: ping/ping.c:1303
 #, c-format
 msgid "Destination Protocol Unreachable\n"
-msgstr ""
+msgstr "Målprotokollet kan inte nås\n"
 
 #: ping/ping.c:1306
 #, c-format
 msgid "Destination Port Unreachable\n"
-msgstr ""
+msgstr "Målporten kan inte nås\n"
 
 #: ping/ping.c:1309
 #, c-format
 msgid "Frag needed and DF set (mtu = %u)\n"
-msgstr ""
+msgstr "Fragmentering krävs och DF är satt (mtu = %u)\n"
 
 #: ping/ping.c:1312
 #, c-format
 msgid "Source Route Failed\n"
-msgstr ""
+msgstr "Källrutt misslyckades\n"
 
 #: ping/ping.c:1315
 #, c-format
 msgid "Destination Net Unknown\n"
-msgstr ""
+msgstr "Målnätverket är okänt\n"
 
 #: ping/ping.c:1318
 #, c-format
 msgid "Destination Host Unknown\n"
-msgstr ""
+msgstr "Målvärden är okänd\n"
 
 #: ping/ping.c:1321
 #, c-format
 msgid "Source Host Isolated\n"
-msgstr ""
+msgstr "Källvärden är isolerad\n"
 
 #: ping/ping.c:1324
 #, c-format
 msgid "Destination Net Prohibited\n"
-msgstr ""
+msgstr "Målnätverket är förbjudet\n"
 
 #: ping/ping.c:1327
 #, c-format
 msgid "Destination Host Prohibited\n"
-msgstr ""
+msgstr "Målvärden är förbjuden\n"
 
 #: ping/ping.c:1330
 #, c-format
 msgid "Destination Net Unreachable for Type of Service\n"
-msgstr ""
+msgstr "Målnätverket kan inte nås för den här tjänsttypen\n"
 
 #: ping/ping.c:1333
 #, c-format
 msgid "Destination Host Unreachable for Type of Service\n"
-msgstr ""
+msgstr "Målvärden kan inte nås för den här tjänsttypen\n"
 
 #: ping/ping.c:1336
 #, c-format
 msgid "Packet filtered\n"
-msgstr ""
+msgstr "Paketet filtrerades\n"
 
 #: ping/ping.c:1339
 #, c-format
 msgid "Precedence Violation\n"
-msgstr ""
+msgstr "Prioritetsöverträdelse\n"
 
 #: ping/ping.c:1342
 #, c-format
 msgid "Precedence Cutoff\n"
-msgstr ""
+msgstr "Prioriteten har sänkts\n"
 
 #: ping/ping.c:1345
 #, c-format
 msgid "Dest Unreachable, Bad Code: %d\n"
-msgstr ""
+msgstr "Målet kan inte nås, felaktig kod: %d\n"
 
 #: ping/ping.c:1352
 #, c-format
 msgid "Source Quench\n"
-msgstr ""
+msgstr "Source Quench\n"
 
 #: ping/ping.c:1359
 #, c-format
 msgid "Redirect Network"
-msgstr ""
+msgstr "Omdirigering av nätverk"
 
 #: ping/ping.c:1362
 #, c-format
 msgid "Redirect Host"
-msgstr ""
+msgstr "Omdirigering av värd"
 
 #: ping/ping.c:1365
 #, c-format
 msgid "Redirect Type of Service and Network"
-msgstr ""
+msgstr "Omdirigering av tjänsttyp och nätverk"
 
 #: ping/ping.c:1368
 #, c-format
 msgid "Redirect Type of Service and Host"
-msgstr ""
+msgstr "Omdirigering av tjänsttyp och värd"
 
 #: ping/ping.c:1371
 #, c-format
 msgid "Redirect, Bad Code: %d"
-msgstr ""
+msgstr "Omdirigering, felaktig kod: %d"
 
 #: ping/ping.c:1382
 #, c-format
 msgid "(New nexthop: %s)\n"
-msgstr ""
+msgstr "(Nytt nästa hopp: %s)\n"
 
 #: ping/ping.c:1388
 #, c-format
 msgid "Echo Request\n"
-msgstr ""
+msgstr "Ekoförfrågan\n"
 
 #: ping/ping.c:1394
 #, c-format
 msgid "Time to live exceeded\n"
-msgstr ""
+msgstr "TTL överskreds\n"
 
 #: ping/ping.c:1397
 #, c-format
 msgid "Frag reassembly time exceeded\n"
-msgstr ""
+msgstr "Tidsgränsen för fragmentåtersättning överskreds\n"
 
 #: ping/ping.c:1400
 #, c-format
 msgid "Time exceeded, Bad Code: %d\n"
-msgstr ""
+msgstr "Tidsgränsen överskreds, felaktig kod: %d\n"
 
 #: ping/ping.c:1407
 #, c-format
 msgid "Parameter problem: pointer = %u\n"
-msgstr ""
+msgstr "Parametreringsproblem: pekare = %u\n"
 
 #: ping/ping.c:1413
 #, c-format
 msgid "Timestamp\n"
-msgstr ""
+msgstr "Tidsstämpel\n"
 
 #: ping/ping.c:1417
 #, c-format
 msgid "Timestamp Reply\n"
-msgstr ""
+msgstr "Tidsstämpelsvar\n"
 
 #: ping/ping.c:1421
 #, c-format
 msgid "Information Request\n"
-msgstr ""
+msgstr "Informationsbegäran\n"
 
 #: ping/ping.c:1425
 #, c-format
 msgid "Information Reply\n"
-msgstr ""
+msgstr "Informationssvar\n"
 
 #: ping/ping.c:1430
 #, c-format
 msgid "Address Mask Request\n"
-msgstr ""
+msgstr "Adressmaskbegäran\n"
 
 #: ping/ping.c:1435
 #, c-format
 msgid "Address Mask Reply\n"
-msgstr ""
+msgstr "Adressmasksvar\n"
 
 #: ping/ping.c:1439
 #, c-format
 msgid "Bad ICMP type: %d\n"
-msgstr ""
+msgstr "Felaktig ICMP-typ: %d\n"
 
 #: ping/ping.c:1491 ping/ping6_common.c:540
 msgid "local error"
-msgstr ""
+msgstr "lokalt fel"
 
 #: ping/ping.c:1493
 #, c-format
 msgid "local error: message too long, mtu=%u"
-msgstr ""
+msgstr "lokalt fel: meddelandet är för långt, mtu=%u"
 
 #: ping/ping.c:1641 ping/ping6_common.c:670
 #, c-format
 msgid " icmp_seq=%u"
-msgstr ""
+msgstr " icmp_seq=%u"
 
 #: ping/ping.c:1666
 #, c-format
 msgid "packet too short (%d bytes) from %s"
-msgstr ""
+msgstr "för kort paket (%d byte) från %s"
 
 #: ping/ping.c:1744
 #, c-format
 msgid "From %s: icmp_seq=%u "
-msgstr ""
+msgstr "Från %s: icmp_seq=%u "
 
 #: ping/ping.c:1747
 #, c-format
 msgid "(BAD CHECKSUM)"
-msgstr ""
+msgstr "(FELAKTIG CHECKSUMMA)"
 
 #: ping/ping.c:1769 ping/ping6_common.c:915
 #, c-format
 msgid "From %s: "
-msgstr ""
+msgstr "Från %s: "
 
 #: ping/ping.c:1771
 #, c-format
 msgid "(BAD CHECKSUM)\n"
-msgstr ""
+msgstr "(FELAKTIG CHECKSUMMA)\n"
 
 #: ping/ping.c:1873 ping/ping6_common.c:954
 msgid "WARNING: failed to install socket filter"
-msgstr ""
+msgstr "VARNING: det gick inte att installera socketfiltret"
 
 #: ping/ping.c:1883
 #, c-format
 msgid "%d(%d) bytes of data.\n"
-msgstr ""
+msgstr "%d(%d) byte data.\n"
 
 #: ping/ping6_common.c:149
 msgid "scope discrepancy among the nodes"
-msgstr ""
+msgstr "avvikande omfång mellan noderna"
 
 #: ping/ping6_common.c:269
 #, c-format
@@ -794,213 +873,215 @@ msgid ""
 "minimal interval for multicast ping for user must be >= %d ms, use -i %s (or "
 "higher)"
 msgstr ""
+"minsta intervall för multicast-ping för användare måste vara >= %d ms; "
+"använd -i %s (eller högre)"
 
 #: ping/ping6_common.c:274
 msgid "multicast ping does not fragment"
-msgstr ""
+msgstr "multicast-ping fragmenteras inte"
 
 #: ping/ping6_common.c:333
 msgid "setsockopt(RAW_CHECKSUM) failed - try to continue"
-msgstr ""
+msgstr "setsockopt(RAW_CHECKSUM) misslyckades – försöker fortsätta"
 
 #: ping/ping6_common.c:359
 msgid "can't disable multicast loopback"
-msgstr ""
+msgstr "det går inte att inaktivera multicast-loopback"
 
 #: ping/ping6_common.c:364
 msgid "can't set multicast hop limit"
-msgstr ""
+msgstr "det går inte att ange multicastens hopgräns"
 
 #: ping/ping6_common.c:367
 msgid "can't set unicast hop limit"
-msgstr ""
+msgstr "det går inte att ange unicastens hopgräns"
 
 #: ping/ping6_common.c:379
 msgid "can't receive hop limit"
-msgstr ""
+msgstr "det går inte att ta emot hopgränsen"
 
 #: ping/ping6_common.c:393
 msgid "can't set flowlabel"
-msgstr ""
+msgstr "det går inte att ange flödesetiketten"
 
 #: ping/ping6_common.c:397
 msgid "can't send flowinfo"
-msgstr ""
+msgstr "det går inte att skicka flödesinformationen"
 
 #: ping/ping6_common.c:416
 #, c-format
 msgid "Destination unreachable: "
-msgstr ""
+msgstr "Målet kan inte nås: "
 
 #: ping/ping6_common.c:419
 #, c-format
 msgid "No route"
-msgstr ""
+msgstr "Ingen rutt"
 
 #: ping/ping6_common.c:422
 #, c-format
 msgid "Administratively prohibited"
-msgstr ""
+msgstr "Administrativt förbjudet"
 
 #: ping/ping6_common.c:425
 #, c-format
 msgid "Beyond scope of source address"
-msgstr ""
+msgstr "Utanför källadressens omfång"
 
 #: ping/ping6_common.c:428
 #, c-format
 msgid "Address unreachable"
-msgstr ""
+msgstr "Adressen kan inte nås"
 
 #: ping/ping6_common.c:431
 #, c-format
 msgid "Port unreachable"
-msgstr ""
+msgstr "Porten kan inte nås"
 
 #: ping/ping6_common.c:434
 #, c-format
 msgid "Source address failed ingress/egress policy"
-msgstr ""
+msgstr "Källadressen följer inte inkommande/utgående policy"
 
 #: ping/ping6_common.c:437
 #, c-format
 msgid "Reject route to destination"
-msgstr ""
+msgstr "Avvisningsrutt till destinationen"
 
 #: ping/ping6_common.c:440
 #, c-format
 msgid "Unknown code %d"
-msgstr ""
+msgstr "Okänd kod %d"
 
 #: ping/ping6_common.c:445
 #, c-format
 msgid "Packet too big: mtu=%u"
-msgstr ""
+msgstr "Paketet är för stort: mtu=%u"
 
 #: ping/ping6_common.c:447
 #, c-format
 msgid ", code=%d"
-msgstr ""
+msgstr ", kod=%d"
 
 #: ping/ping6_common.c:450
 #, c-format
 msgid "Time exceeded: "
-msgstr ""
+msgstr "Tidsgränsen överskreds: "
 
 #: ping/ping6_common.c:452
 #, c-format
 msgid "Hop limit"
-msgstr ""
+msgstr "Hopgräns"
 
 #: ping/ping6_common.c:454
 #, c-format
 msgid "Defragmentation failure"
-msgstr ""
+msgstr "Defragmenteringen misslyckades"
 
 #: ping/ping6_common.c:456
 #, c-format
 msgid "code %d"
-msgstr ""
+msgstr "kod %d"
 
 #: ping/ping6_common.c:459
 #, c-format
 msgid "Parameter problem: "
-msgstr ""
+msgstr "Parametreringsproblem: "
 
 #: ping/ping6_common.c:461
 #, c-format
 msgid "Wrong header field "
-msgstr ""
+msgstr "Felaktigt huvudfältsvärde "
 
 #: ping/ping6_common.c:463
 #, c-format
 msgid "Unknown header "
-msgstr ""
+msgstr "Okänt huvudfält "
 
 #: ping/ping6_common.c:465
 #, c-format
 msgid "Unknown option "
-msgstr ""
+msgstr "Okänt alternativ "
 
 #: ping/ping6_common.c:467
 #, c-format
 msgid "code %d "
-msgstr ""
+msgstr "kod %d "
 
 #: ping/ping6_common.c:468
 #, c-format
 msgid "at %u"
-msgstr ""
+msgstr "vid %u"
 
 #: ping/ping6_common.c:471
 #, c-format
 msgid "Echo request"
-msgstr ""
+msgstr "Ekoförfrågan"
 
 #: ping/ping6_common.c:474
 #, c-format
 msgid "Echo reply"
-msgstr ""
+msgstr "Ekosvar"
 
 #: ping/ping6_common.c:477
 #, c-format
 msgid "MLD Query"
-msgstr ""
+msgstr "MLD-förfrågan"
 
 #: ping/ping6_common.c:480
 #, c-format
 msgid "MLD Report"
-msgstr ""
+msgstr "MLD-rapport"
 
 #: ping/ping6_common.c:483
 #, c-format
 msgid "MLD Reduction"
-msgstr ""
+msgstr "MLD-avregistrering"
 
 #: ping/ping6_common.c:486
 #, c-format
 msgid "unknown icmp type: %u"
-msgstr ""
+msgstr "okänd ICMP-typ: %u"
 
 #: ping/ping6_common.c:542
 #, c-format
 msgid "local error: message too long, mtu: %u"
-msgstr ""
+msgstr "lokalt fel: meddelandet är för långt, mtu: %u"
 
 #: ping/ping6_common.c:768
 #, c-format
 msgid " unexpected error in inet_ntop(%s)"
-msgstr ""
+msgstr " oväntat fel i inet_ntop(%s)"
 
 #: ping/ping6_common.c:799
 #, c-format
 msgid " refused"
-msgstr ""
+msgstr " nekad"
 
 #: ping/ping6_common.c:802
 #, c-format
 msgid " unknown"
-msgstr ""
+msgstr " okänd"
 
 #: ping/ping6_common.c:805
 #, c-format
 msgid " unknown code(%02x)"
-msgstr ""
+msgstr " okänd kod (%02x)"
 
 #: ping/ping6_common.c:807
 #, c-format
 msgid "; seq=%u;"
-msgstr ""
+msgstr "; sekvens=%u;"
 
 #: ping/ping6_common.c:848
 #, c-format
 msgid "packet too short: %d bytes"
-msgstr ""
+msgstr "paketet är för kort: %d byte"
 
 #: ping/ping6_common.c:959
 #, c-format
 msgid "%d data bytes\n"
-msgstr ""
+msgstr "%d databyte\n"
 
 #: ping/ping_common.c:49
 #, c-format
@@ -1064,43 +1145,105 @@ msgid ""
 "\n"
 "For more details see ping(8).\n"
 msgstr ""
+"\n"
+"Användning\n"
+"  ping [alternativ] <destination>\n"
+"\n"
+"Alternativ:\n"
+"  <destination>      DNS-namn eller IP-adress\n"
+"  -3                 exakt RTT (avrunda inte svarstiden uppåt)\n"
+"  -a                 spela upp pingljud\n"
+"  -A                 använd adaptiv ping\n"
+"  -B                 lås källadressen\n"
+"  -c <count>         avsluta efter <count> svar\n"
+"  -C                 anropa connect() när socketen skapas\n"
+"  -D                 visa tidsstämplar\n"
+"  -d                 använd socketalternativet SO_DEBUG\n"
+"  -e <identifier>    ange identifierare för ping-sessionen; standardvärdet "
+"är slumpmässigt för\n"
+"                     SOCK_RAW och definieras av kärnan för SOCK_DGRAM\n"
+"                     Innebär att SOCK_RAW används (endast för IPv4 när "
+"identifieraren är 0)\n"
+"  -f                 skicka ping med högsta möjliga hastighet\n"
+"  -h                 visa hjälp och avsluta\n"
+"  -H                 tvinga omvänd DNS-namnuppslagning (användbart för "
+"numeriska\n"
+"                     destinationer eller med -f); åsidosätt -n\n"
+"  -I <interface>     gränssnittsnamn eller adress\n"
+"  -i <interval>      sekunder mellan varje paket\n"
+"  -j                 utdata i JSON-format (experimentellt)\n"
+"  -L                 förhindra loopback av multicast-paket\n"
+"  -l <preload>       skicka <preload> paket medan du väntar på svar\n"
+"  -m <mark>          märk utgående paket\n"
+"  -M <pmtud opt>     ange sökning efter sökvägens MTU: <do|dont|want|probe>\n"
+"  -n                 gör ingen omvänd DNS-namnuppslagning; åsidosätt -H\n"
+"  -O                 rapportera väntande svar\n"
+"  -p <pattern>       innehåll i utfyllnadsbyten\n"
+"  -q                 begränsa utdata\n"
+"  -Q <tclass>        använd <tclass> QoS-bitar\n"
+"  -s <size>          antal databajter som ska skickas\n"
+"  -S <size>          värde för socketalternativet SO_SNDBUF\n"
+"  -t <ttl>           ange time to live\n"
+"  -U                 visa fördröjning mellan användare\n"
+"  -v                 utförliga utdata\n"
+"  -V                 visa version och avsluta\n"
+"  -w <deadline>      vänta högst <deadline> sekunder på svar\n"
+"  -W <timeout>       tid att vänta på svar\n"
+"\n"
+"IPv4-alternativ:\n"
+"  -4                 använd IPv4\n"
+"  -b                 tillåt ping till broadcast-adress\n"
+"  -R                 registrera rutten\n"
+"  -T <timestamp>     ange tidsstämpeltyp: <tsonly|tsandaddr|tsprespec>\n"
+"\n"
+"IPv6-alternativ:\n"
+"  -6                 använd IPv6\n"
+"  -F <flowlabel>     ange flödesetikett; standardvärdet är slumpmässigt\n"
+"  -N <nodeinfo opt>  använd IPv6 Node Information-fråga; prova <help> som "
+"argument\n"
+"\n"
+"Mer information finns i manualsidan ping(8).\n"
 
 #: ping/ping_common.c:219
 #, c-format
 msgid "patterns must be specified as hex digits: %s"
-msgstr ""
+msgstr "mönster måste anges som hexadecimala siffror: %s"
 
 #: ping/ping_common.c:234
 #, c-format
 msgid "PATTERN: 0x"
-msgstr ""
+msgstr "MÖNSTER: 0x"
 
 #: ping/ping_common.c:355
 #, c-format
 msgid "no answer yet for icmp_seq=%lu\n"
-msgstr ""
+msgstr "inget svar ännu för icmp_seq=%lu\n"
 
 #: ping/ping_common.c:454
 msgid "WARNING: buffer size overflow, reduce packet size or preload"
 msgstr ""
+"VARNING: buffertstorleken överskreds; minska paketstorleken eller "
+"förladdningen"
 
 #: ping/ping_common.c:468
 msgid "WARNING: probably, rcvbuf is not enough to hold preload"
-msgstr ""
+msgstr "VARNING: rcvbuf är troligen för liten för att rymma förladdningen"
 
 #: ping/ping_common.c:487
 #, c-format
 msgid "WARNING: failed to set mark: %u"
-msgstr ""
+msgstr "VARNING: det gick inte att ange markering: %u"
 
 #: ping/ping_common.c:490
 msgid ""
 "=> missing cap_net_admin+p or cap_net_raw+p (since Linux 5.17) capability?"
 msgstr ""
+"=> saknas kanske cap_net_admin+p- eller cap_net_raw+p-kapacitet (sedan Linux "
+"5.17)?"
 
 #: ping/ping_common.c:495
 msgid "WARNING: SO_MARK not supported"
-msgstr ""
+msgstr "VARNING: SO_MARK stöds inte"
 
 #: ping/ping_common.c:511
 #, c-format
@@ -1108,70 +1251,72 @@ msgid ""
 "cannot flood, minimal interval for user must be >= %d ms, use -i %s (or "
 "higher)"
 msgstr ""
+"det går inte att översvämningspinga; minsta intervall för användare måste "
+"vara >= %d ms; använd -i %s (eller högre)"
 
 #: ping/ping_common.c:515
 #, c-format
 msgid "illegal preload and/or interval: %d"
-msgstr ""
+msgstr "ogiltig förladdning och/eller intervall: %d"
 
 #: ping/ping_common.c:527
 msgid "Warning: no SO_TIMESTAMP support, falling back to SIOCGSTAMP"
-msgstr ""
+msgstr "Varning: SO_TIMESTAMP stöds inte; använder SIOCGSTAMP i stället"
 
 #: ping/ping_common.c:771 ping/ping_common.c:776
 #, c-format
 msgid "Warning: invalid tv_usec %ld us"
-msgstr ""
+msgstr "Varning: ogiltigt tv_usec-värde %ld µs"
 
 #: ping/ping_common.c:781
 #, c-format
 msgid "Warning: invalid tv_sec %ld s"
-msgstr ""
+msgstr "Varning: ogiltigt tv_sec-värde %ld s"
 
 #: ping/ping_common.c:784
 #, c-format
 msgid "Warning: time of day goes back (%ld s), taking countermeasures"
-msgstr ""
+msgstr "Varning: klockan går bakåt (%ld s); vidtar motåtgärder"
 
 #: ping/ping_common.c:837
 #, c-format
 msgid "%d bytes "
-msgstr ""
+msgstr "%d byte "
 
 #: ping/ping_common.c:839
 #, c-format
 msgid "from %s:"
-msgstr ""
+msgstr "från %s:"
 
 #: ping/ping_common.c:845
 #, c-format
 msgid " ident=%d"
-msgstr ""
+msgstr " ident=%d"
 
 #: ping/ping_common.c:848
 #, c-format
 msgid " ttl=%d"
-msgstr ""
+msgstr " ttl=%d"
 
 #: ping/ping_common.c:880
 #, c-format
 msgid " time=%s ms"
-msgstr ""
+msgstr " tid=%s ms"
 
 #: ping/ping_common.c:884
 #, c-format
 msgid " (DUP!)"
-msgstr ""
+msgstr " (DUBBLETT!)"
 
 #: ping/ping_common.c:886
 #, c-format
 msgid " (BAD CHECKSUM!)"
-msgstr ""
+msgstr " (FELAKTIG CHECKSUMMA!)"
 
 #: ping/ping_common.c:888
 #, c-format
 msgid " (DIFFERENT ADDRESS!)"
-msgstr ""
+msgstr " (ANNAN ADRESS!)"
 
 #: ping/ping_common.c:895
 #, c-format
@@ -1179,135 +1324,137 @@ msgid ""
 "\n"
 "wrong data byte #%d should be 0x%x but was 0x%x"
 msgstr ""
+"\n"
+"felaktig databajt #%d: skulle vara 0x%x men var 0x%x"
 
 #: ping/ping_common.c:932
 #, c-format
 msgid "%ld/%ld packets, %d%% loss"
-msgstr ""
+msgstr "%ld/%ld paket, %d%% förlust"
 
 #: ping/ping_common.c:937
 #, c-format
 msgid ", min/avg/ewma/max = %ld.%03ld/%lu.%03ld/%d.%03d/%ld.%03ld ms"
-msgstr ""
+msgstr ", min/medel/ewma/max = %ld.%03ld/%lu.%03ld/%d.%03d/%ld.%03ld ms"
 
 #: ping/ping_json.c:17
 msgid "Overflow during JSON construction"
-msgstr ""
+msgstr "Översvämning vid skapande av JSON"
 
 #: ping/ping_output.c:50
 #, c-format
 msgid "From %s icmp_seq=%u "
-msgstr ""
+msgstr "Från %s icmp_seq=%u "
 
 #: ping/ping_output.c:56
 #, c-format
 msgid " parse error (%s)"
-msgstr ""
+msgstr " tolkningsfel (%s)"
 
 #: ping/ping_output.c:64
 #, c-format
 msgid " unknown qtype(0x%02x)"
-msgstr ""
+msgstr " okänd qtype (0x%02x)"
 
 #: ping/ping_output.c:76
 #, c-format
 msgid " (truncated)"
-msgstr ""
+msgstr " (avkortat)"
 
 #: ping/ping_output.c:85
 #, c-format
 msgid "PING %s (%s) "
-msgstr ""
+msgstr "PING %s (%s) "
 
 #: ping/ping_output.c:88
 #, c-format
 msgid ", flow 0x%05x, "
-msgstr ""
+msgstr ", flöde 0x%05x, "
 
 #: ping/ping_output.c:96
 #, c-format
 msgid "from %s %s: "
-msgstr ""
+msgstr "från %s %s: "
 
 #: ping/ping_output.c:149
 #, c-format
 msgid "rtt min/avg/max/mdev = %s/%s/%s/%s ms"
-msgstr ""
+msgstr "rtt min/medel/max/mdev = %s/%s/%s/%s ms"
 
 #: ping/ping_output.c:165
 #, c-format
 msgid "--- %s ping statistics ---\n"
-msgstr ""
+msgstr "--- pingstatistik för %s ---\n"
 
 #: ping/ping_output.c:166
 #, c-format
 msgid "%ld packets transmitted, "
-msgstr ""
+msgstr "%ld paket skickade, "
 
 #: ping/ping_output.c:167
 #, c-format
 msgid "%ld received"
-msgstr ""
+msgstr "%ld mottagna"
 
 #: ping/ping_output.c:169
 #, c-format
 msgid ", +%ld duplicates"
-msgstr ""
+msgstr ", +%ld dubbletter"
 
 #: ping/ping_output.c:171
 #, c-format
 msgid ", +%ld corrupted"
-msgstr ""
+msgstr ", +%ld skadade"
 
 #: ping/ping_output.c:173
 #, c-format
 msgid ", +%ld errors"
-msgstr ""
+msgstr ", +%ld fel"
 
 #: ping/ping_output.c:179
 #, c-format
 msgid ", %g%% packet loss"
-msgstr ""
+msgstr ", %g%% paketförlust"
 
 #: ping/ping_output.c:181
 #, c-format
 msgid ", time %llums"
-msgstr ""
+msgstr ", tid %llums"
 
 #: ping/ping_output.c:194
 #, c-format
 msgid "pipe %d"
-msgstr ""
+msgstr "pipe %d"
 
 #: ping/ping_output.c:210
 #, c-format
 msgid "ipg/ewma %s/%s ms"
-msgstr ""
+msgstr "ipg/ewma %s/%s ms"
 
 #: tracepath.c:267
 #, c-format
 msgid "<Malformed interface information extension>\n"
-msgstr ""
+msgstr "<Felaktigt tillägg med gränssnittsinformation>\n"
 
 #: tracepath.c:276
 #, c-format
 msgid "Unable to read the ICMP extension header\n"
-msgstr ""
+msgstr "Det gick inte att läsa ICMP-tilläggshuvudet\n"
 
 #: tracepath.c:282
 #, c-format
 msgid "Invalid extension version\n"
-msgstr ""
+msgstr "Ogiltig tilläggsversion\n"
 
 #: tracepath.c:295
 #, c-format
 msgid "Invalid object length\n"
-msgstr ""
+msgstr "Ogiltig objektlängd\n"
 
 #: tracepath.c:304
 #, c-format
 msgid "<unknown object class number (%u)>\n"
-msgstr ""
+msgstr "<okänt objektklassnummer (%u)>\n"
 
 #: tracepath.c:402
 #, c-format
@@ -1315,6 +1462,8 @@ msgid ""
 "cmsg6:%d\n"
 " "
 msgstr ""
+"cmsg6:%d\n"
+" "
 
 #: tracepath.c:414
 #, c-format
@@ -1322,59 +1471,61 @@ msgid ""
 "cmsg4:%d\n"
 " "
 msgstr ""
+"cmsg4:%d\n"
+" "
 
 #: tracepath.c:419
 #, c-format
 msgid "no info\n"
-msgstr ""
+msgstr "ingen information\n"
 
 #: tracepath.c:423
 msgid "[LOCALHOST]"
-msgstr ""
+msgstr "[LOKALVÄRD]"
 
 #: tracepath.c:471
 #, c-format
 msgid "%3lld.%03ldms "
-msgstr ""
+msgstr "%3lld.%03ldms "
 
 #: tracepath.c:475
 #, c-format
 msgid "(This broken router returned corrupted payload) "
-msgstr ""
+msgstr "(Den trasiga routern returnerade en skadad nyttolast) "
 
 #: tracepath.c:493
 #, c-format
 msgid "pmtu %d\n"
-msgstr ""
+msgstr "pmtu %d\n"
 
 #: tracepath.c:499
 #, c-format
 msgid "reached\n"
-msgstr ""
+msgstr "nådd\n"
 
 #: tracepath.c:516
 #, c-format
 msgid "asymm %2d "
-msgstr ""
+msgstr "asymm %2d "
 
 #: tracepath.c:532
 msgid "NET ERROR"
-msgstr ""
+msgstr "NÄTFEL"
 
 #: tracepath.c:543
 #, c-format
 msgid "ICMP extension is invalid\n"
-msgstr ""
+msgstr "ICMP-tillägget är ogiltigt\n"
 
 #: tracepath.c:592
 #, c-format
 msgid "%2d?: reply received 8)\n"
-msgstr ""
+msgstr "%2d?: svar mottaget 8)\n"
 
 #: tracepath.c:598
 #, c-format
 msgid "%2d:  send failed\n"
-msgstr ""
+msgstr "%2d:  sändning misslyckades\n"
 
 #: tracepath.c:605
 #, c-format
@@ -1397,37 +1548,54 @@ msgid ""
 "\n"
 "For more details see tracepath(8).\n"
 msgstr ""
+"\n"
+"Användning\n"
+"  tracepath [alternativ] <destination>\n"
+"\n"
+"Alternativ:\n"
+"  -4             använd IPv4\n"
+"  -6             använd IPv6\n"
+"  -b             visa både namn och IP-adress\n"
+"  -l <length>    använd paketlängden <length>\n"
+"  -m <hops>      använd högsta antal hopp <hops>\n"
+"  -n             gör ingen omvänd DNS-namnuppslagning\n"
+"  -p <port>      använd destinationsporten <port>\n"
+"  -e             visa ICMP-tillägg (om sådana finns)\n"
+"  -V             visa version och avsluta\n"
+"  <destination>  DNS-namn eller IP-adress\n"
+"\n"
+"Mer information finns i manualsidan tracepath(8).\n"
 
 #: tracepath.c:664 tracepath.c:669
 msgid "Only one -4 or -6 option may be specified"
-msgstr ""
+msgstr "Bara ett av alternativen -4 och -6 får anges"
 
 #: tracepath.c:827
 #, c-format
 msgid "%2d:  no reply\n"
-msgstr ""
+msgstr "%2d:  inget svar\n"
 
 #: tracepath.c:829
 #, c-format
 msgid "     Too many hops: pmtu %d\n"
-msgstr ""
+msgstr "     För många hopp: pmtu %d\n"
 
 #: tracepath.c:834
 #, c-format
 msgid "     Resume: pmtu %d "
-msgstr ""
+msgstr "     Återuppta: pmtu %d "
 
 #: tracepath.c:836
 #, c-format
 msgid "hops %d "
-msgstr ""
+msgstr "hopp %d "
 
 #: tracepath.c:838
 #, c-format
 msgid "back %d "
-msgstr ""
+msgstr "bakåt %d "
 
 #: tracepath.c:843
 #, c-format
 msgid "pktlen must be within: %d < value <= %d"
-msgstr ""
+msgstr "pktlen måste ligga inom intervallet: %d < värde <= %d"
