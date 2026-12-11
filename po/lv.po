@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: iputils\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-08-19 19:59+0200\n"
-"PO-Revision-Date: 2026-11-23 21:18+0000\n"
+"PO-Revision-Date: 2026-12-11 17:13+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/iputils/"
 "iputils/lv/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n % 10 == 0 || n % 100 >= 11 && n % 100 <= "
 "19) ? 0 : ((n % 10 == 1 && n % 100 != 11) ? 1 : 2);\n"
-"X-Generator: Weblate 2026.11.2\n"
+"X-Generator: Weblate 2026.12.1\n"
 
 #: arping.c:123
 #, c-format
@@ -42,7 +42,7 @@ msgid ""
 msgstr ""
 "\n"
 "Lietošana:\n"
-"  arping [opcijas] <mērķis>\n"
+"  arping [opcijas] <galamērķis>\n"
 "\n"
 "Opcijas:\n"
 "  -f            iziet pēc pirmās atbildes\n"
@@ -69,7 +69,7 @@ msgid ""
 msgstr ""
 "\n"
 "  -s <avots>    avota IP adrese\n"
-"  <mērķis>      DNS nosaukums vai IP adrese\n"
+"  <galamērķis>      DNS nosaukums vai IP adrese\n"
 "\n"
 "Sīkāku informāciju skatiet arping(8).\n"
 
@@ -229,7 +229,7 @@ msgid ""
 msgstr ""
 "\n"
 "Lietošana:\n"
-"  clockdiff [opcijas] <mērķis>\n"
+"  clockdiff [opcijas] <galamērķis>\n"
 "\n"
 "Opcijas:\n"
 "                bez -o izmantot tikai icmp laikspiedolu (skatiet RFC0792, "
@@ -241,7 +241,7 @@ msgstr ""
 "  -I            --time-format=iso aizstājvārds\n"
 "  -h, --help    parādīt šo palīdzību\n"
 "  -V, --version izvadīt versiju un iziet\n"
-"  <mērķis>      DNS nosaukums vai IP adrese\n"
+"  <galamērķis>      DNS nosaukums vai IP adrese\n"
 "\n"
 "Sīkāku informāciju skatiet clockdiff(8).\n"
 
@@ -640,22 +640,22 @@ msgstr "Echo atbilde\n"
 #: ping/ping.c:1297
 #, c-format
 msgid "Destination Net Unreachable\n"
-msgstr "Mērķa tīkls nav sasniedzams\n"
+msgstr "Galamērķa tīkls nav sasniedzams\n"
 
 #: ping/ping.c:1300
 #, c-format
 msgid "Destination Host Unreachable\n"
-msgstr "Mērķa resursdators nav sasniedzams\n"
+msgstr "Galamērķa resursdators nav sasniedzams\n"
 
 #: ping/ping.c:1303
 #, c-format
 msgid "Destination Protocol Unreachable\n"
-msgstr "Mērķa protokols nav sasniedzams\n"
+msgstr "Galamērķa protokols nav sasniedzams\n"
 
 #: ping/ping.c:1306
 #, c-format
 msgid "Destination Port Unreachable\n"
-msgstr "Mērķa ports nav sasniedzams\n"
+msgstr "Galamērķa ports nav sasniedzams\n"
 
 #: ping/ping.c:1309
 #, c-format
@@ -670,12 +670,12 @@ msgstr "Avota maršruts neizdevās\n"
 #: ping/ping.c:1315
 #, c-format
 msgid "Destination Net Unknown\n"
-msgstr "Mērķa tīkls nav zināms\n"
+msgstr "Galamērķa tīkls nav zināms\n"
 
 #: ping/ping.c:1318
 #, c-format
 msgid "Destination Host Unknown\n"
-msgstr "Mērķa resursdators nav zināms\n"
+msgstr "Galamērķa resursdators nav zināms\n"
 
 #: ping/ping.c:1321
 #, c-format
@@ -685,22 +685,22 @@ msgstr "Avota resursdators izolēts\n"
 #: ping/ping.c:1324
 #, c-format
 msgid "Destination Net Prohibited\n"
-msgstr "Mērķa tīkls aizliegts\n"
+msgstr "Galamērķa tīkls aizliegts\n"
 
 #: ping/ping.c:1327
 #, c-format
 msgid "Destination Host Prohibited\n"
-msgstr "Mērķa resursdators aizliegts\n"
+msgstr "Galamērķa resursdators aizliegts\n"
 
 #: ping/ping.c:1330
 #, c-format
 msgid "Destination Net Unreachable for Type of Service\n"
-msgstr "Mērķa tīkls nav sasniedzams šim pakalpojuma tipam\n"
+msgstr "Galamērķa tīkls nav sasniedzams šim pakalpojuma tipam\n"
 
 #: ping/ping.c:1333
 #, c-format
 msgid "Destination Host Unreachable for Type of Service\n"
-msgstr "Mērķa resursdators nav sasniedzams šim pakalpojuma tipam\n"
+msgstr "Galamērķa resursdators nav sasniedzams šim pakalpojuma tipam\n"
 
 #: ping/ping.c:1336
 #, c-format
@@ -913,7 +913,7 @@ msgstr "nevar nosūtīt flowinfo"
 #: ping/ping6_common.c:416
 #, c-format
 msgid "Destination unreachable: "
-msgstr "Mērķis nav sasniedzams: "
+msgstr "Galamērķis nav sasniedzams: "
 
 #: ping/ping6_common.c:419
 #, c-format
@@ -948,7 +948,7 @@ msgstr "Avota adrese neatbilst ieejas/izejas politikai"
 #: ping/ping6_common.c:437
 #, c-format
 msgid "Reject route to destination"
-msgstr "Noraidīt maršrutu uz mērķi"
+msgstr "Noraidīt maršrutu uz galamērķi"
 
 #: ping/ping6_common.c:440
 #, c-format
@@ -1149,10 +1149,10 @@ msgid ""
 msgstr ""
 "\n"
 "Lietošana\n"
-"  ping [opcijas] <mērķis>\n"
+"  ping [opcijas] <galamērķis>\n"
 "\n"
 "Opcijas:\n"
-"  <mērķis>           DNS nosaukums vai IP adrese\n"
+"  <galamērķis>           DNS nosaukums vai IP adrese\n"
 "  -3                 RTT precizitāte (nenoapaļot rezultāta laiku)\n"
 "  -a                 izmantot dzirdamu ping\n"
 "  -A                 izmantot adaptīvu ping\n"
@@ -1171,7 +1171,7 @@ msgstr ""
 "  -h                 izvadīt palīdzību un iziet\n"
 "  -H                 piespiedu reversā DNS nosaukumu atrisināšana (noder "
 "skaitliskiem\n"
-"                     mērķiem vai ar -f), aizstāj -n\n"
+"                     galamērķiem vai ar -f), aizstāj -n\n"
 "  -I <saskarne>      saskarnes nosaukums vai adrese\n"
 "  -i <intervāls>     sekundes starp katras paketes nosūtīšanu\n"
 "  -j                 JSON izvade (eksperimentāla)\n"
@@ -1555,7 +1555,7 @@ msgid ""
 msgstr ""
 "\n"
 "Lietošana\n"
-"  tracepath [opcijas] <mērķis>\n"
+"  tracepath [opcijas] <galamērķis>\n"
 "\n"
 "Opcijas:\n"
 "  -4             izmantot IPv4\n"
@@ -1564,10 +1564,10 @@ msgstr ""
 "  -l <garums>    izmantot paketes garumu <garums>\n"
 "  -m <lēcieni>   izmantot maksimāli <lēcieni> lēcienus\n"
 "  -n             bez reversās DNS nosaukumu atrisināšanas\n"
-"  -p <ports>     izmantot mērķa portu <ports>\n"
+"  -p <ports>     izmantot galamērķa portu <ports>\n"
 "  -e             rādīt ICMP paplašinājumus (ja ir)\n"
 "  -V             izvadīt versiju un iziet\n"
-"  <mērķis>       DNS nosaukums vai IP adrese\n"
+"  <galamērķis>       DNS nosaukums vai IP adrese\n"
 "\n"
 "Sīkāku informāciju skatiet tracepath(8).\n"
 
